@@ -1,0 +1,203 @@
+# Implementation Tasks: Personal Resume and Developer Portfolio Website
+
+**Feature:** `001-personal-resume-website`  
+**Specification:** `spec.md`  
+**Implementation Plan:** `plan.md`  
+**Status:** Ready for Implementation
+
+## Amendments (2026-11-04)
+
+Approved after the pre-implementation review. Where an amendment conflicts with
+the original task text below, the amendment wins.
+
+- **A1 Git first:** Git is set up and the documents are committed before any
+  implementation (new T000). Commit after every task group.
+- **A2 Mobile-first and accessibility throughout:** Every UI task is built
+  mobile-first (base CSS targets the smallest screen; `min-width` queries enhance
+  it) and includes semantic HTML, alt text, visible focus styles, and a keyboard
+  check. Phase 8 is a refinement and verification pass, not the first time
+  these are addressed.
+- **A3 Single project detail page:** Projects open at `project.html?id=<id>`.
+  There are no per-project HTML files. Each project in `projects.js` has a unique
+  `id`.
+- **A4 Skills on About page:** The About page shows the complete categorized
+  skills list. The Home page shows only skills marked `featured`.
+- **A5 Footer:** A shared footer component is implemented after the content modules exist.
+- **A6 Interactions:** Smooth scrolling, hover effects, theme transitions,
+  entrance animations, and hero decoration are explicit tasks, all respecting
+  reduced-motion preferences.
+- **A7 Interests:** `profile.js` includes an `interests` field, shown on the About page.
+- **A8 Housekeeping:** The file is named `tasks.md`; the plan status is Approved.
+
+## Task Organization
+
+- Tasks are grouped by implementation phase.
+- Tasks should be completed in order unless explicitly marked as parallelizable.
+- Each task should be verified before proceeding.
+- Avoid implementing features that have not been defined in the approved specification.
+
+## Phase 1: Project Foundation
+
+- [ ] T000 Verify or initialize the Git repository (default branch main), save spec.md, plan.md, and tasks.md in specs/001-personal-resume-website/, make an initial commit of the constitution, specification, plan, and tasks, then create the 001-personal-resume-website branch for implementation.
+- [ ] T001 Create index.html, about.html, projects.html, contact.html, and project.html.
+- [ ] T002 Create the initial project asset directories for images, project screenshots, and documents.
+- [ ] T003 Create the `content/` directory for centralized JavaScript data.
+- [ ] T004 Create the `styles/` directory and its four CSS files.
+- [ ] T005 Create the `scripts/` directory and its shared JavaScript files.
+- [ ] T006 Create Create scripts/pages/ with home.js, about.js, projects.js, contact.js, and project.js.
+- [ ] T007 Create the initial `.gitignore` file.
+- [ ] T008 Create the initial `README.md`.
+- [ ] T009 Configure the HTML files to load the appropriate CSS and JavaScript modules.
+- [ ] T010 Run the website locally using VS Code Live Server and verify that the initial pages load.
+
+## Phase 2: Design System and Shared Components
+
+- [ ] T011 Define the initial color palette using CSS custom properties.
+- [ ] T012 Define typography, spacing, container widths, and base layout styles in `global.css`.
+- [ ] T013 Implement reusable button styles in `components.css`.
+- [ ] T014 Implement reusable card and technology-tag styles.
+- [ ] T015 Establish shared page layout and footer styling.
+- [ ] T016 Create the shared navigation structure.
+- [ ] T017 Verify that the design system is consistent across all initial pages.
+- [ ] T017A Add smooth scrolling (only when reduced motion is not requested) and gentle hover and focus transitions for links, buttons, and cards.
+
+## Phase 3: Navigation and Theme Functionality
+
+- [ ] T018 Implement the shared navigation component in `navigation.js`.
+- [ ] T019 Implement desktop navigation behavior.
+- [ ] T020 Implement the collapsible mobile navigation menu.
+- [ ] T021 Add keyboard interaction and accessible navigation states.
+- [ ] T022 Implement system color preference detection in `theme.js`.
+- [ ] T023 Implement manual light and dark theme switching.
+- [ ] T023A Add a subtle theme-change transition that respects reduced-motion preferences.
+- [ ] T024 Save manually selected theme preferences using `localStorage`.
+- [ ] T025 Restore saved theme preferences when the website is reopened.
+- [ ] T026 Prevent unnecessary theme flashing during initial page loading.
+- [ ] T027 Test navigation and theme functionality across all main pages.
+
+## Phase 4: Centralized Content Modules
+
+- [ ] T028 Create profile.js with structured profile information, including an interests list.
+- [ ] T029 Create `education.js` with educational background data.
+- [ ] T030 Create skills.js with categorized skills; each skill has a featured flag.
+- [ ] T031 Create projects.js; each project has a unique, URL-safe id. The detail URL is derived as project.html?id=<'id>.
+- [ ] T032 Create `experiences.js` with achievements and experience data.
+- [ ] T033 Verify that all content modules export valid JavaScript data.
+- [ ] T034 Verify that page scripts can successfully import centralized content.
+- [ ] T034A Implement the shared footer component in components.js, rendering professional links from profile.js.
+
+## Phase 5: Main Website Pages
+
+### Homepage
+
+- [ ] T035 Create the homepage semantic HTML structure.
+- [ ] T036 Implement the hero section with profile image, name, introduction, and CTA buttons.
+- [ ] T036A Add subtle developer-themed decorative elements to the hero (CSS or inline SVG), hidden from assistive technology, that do not overpower the introduction.
+- [ ] T037 Connect profile information from `profile.js` to the homepage.
+- [ ] T038 Implement the short About Me section.
+- [ ] T039 Render the skills marked featured on the homepage.
+- [ ] T040 Render featured projects using centralized project data.
+- [ ] T041 Implement the contact preview section.
+- [ ] T042 Implement homepage-specific interactions and styling.
+- [ ] T042A Add minimal CSS-based entrance animations to the homepage that respect reduced-motion preferences.
+
+### About Page
+
+- [ ] T043 Create the About page semantic HTML structure.
+- [ ] T044 Render the detailed biography from centralized profile data.
+- [ ] T044A Render personal and professional interests from profile.js on the About page.
+- [ ] T045 Render educational background from `education.js`.
+- [ ] T046 Render achievements and experiences from `experiences.js`.
+- [ ] T046A Render the complete categorized skills list from skills.js on the About page.
+- [ ] T047 Implement About page-specific styling.
+
+### Projects Page
+
+- [ ] T048 Create the Projects page semantic HTML structure.
+- [ ] T049 Implement the featured projects presentation.
+- [ ] T050 Implement the additional project gallery.
+- [ ] T051 Render project cards from centralized project data.
+- [ ] T052 Link each project card to project.html?id=<'id>.
+- [ ] T053 Implement Projects page-specific styling.
+
+### Contact Page
+
+- [ ] T054 Create the Contact page semantic HTML structure.
+- [ ] T055 Display the professional email address.
+- [ ] T056 Implement the clickable `mailto:` link.
+- [ ] T057 Display GitHub, LinkedIn, and other professional links.
+- [ ] T058 Implement Contact page-specific styling.
+
+## Phase 6: Individual Project Detail Pages
+
+- [ ] T059 Define the reusable project detail layout in project.html.
+- [ ] T060 Implement scripts/pages/project.js: read id from the query string, find the project in projects.js, render it, and update the page title.
+- [ ] T060A Show a friendly "Project not found" message with a link back to Projects when the id is missing or invalid.
+- [ ] T061 Add the first project entries to projects.js so project.html can render them. No per-project HTML files.
+- [ ] T062 Display project overview and purpose.
+- [ ] T063 Display project screenshots and visual demonstrations.
+- [ ] T064 Display key features and technologies used.
+- [ ] T065 Display development challenges and lessons learned.
+- [ ] T066 Add GitHub repository and live demo links where available.
+- [ ] T067 Verify each published project opens at project.html?id=<'id>.
+
+## Phase 7: Resume and Personal Assets
+
+- [ ] T068 Add a placeholder profile image.
+- [ ] T069 Add a placeholder PDF resume.
+- [ ] T070 Implement the Download Resume action.
+- [ ] T071 Verify that the PDF file downloads or opens correctly.
+- [ ] T072 Verify that profile images and document paths work locally.
+
+## Phase 8: Responsive Design and Accessibility
+
+- [ ] T073 Review the mobile-first base styles and consolidate tablet/desktop enhancements in responsive.css using min-width queries.
+- [ ] T074 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [ ] T075 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [ ] T076 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [ ] T077 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [ ] T078 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
+- [ ] T079 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
+- [ ] T080 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
+- [ ] T081 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
+
+## Phase 9: Final Content and Quality Assurance
+
+- [ ] T082 Replace placeholder profile information with approved personal content.
+- [ ] T083 Replace placeholder education, skills, and experience information.
+- [ ] T084 Add actual project descriptions and screenshots.
+- [ ] T085 Add the actual profile photo.
+- [ ] T086 Replace the placeholder resume with the final PDF.
+- [ ] T087 Verify all professional links and contact information.
+- [ ] T088 Check all pages for broken links and missing assets.
+- [ ] T089 Check browser console for JavaScript errors.
+- [ ] T090 Verify all functional requirements against `spec.md`.
+
+## Phase 10: GitHub and Deployment
+
+- [ ] T091 Verify the repository is clean, the history is meaningful, and the feature branch is merged to main before deployment.
+- [ ] T092 Create and configure the GitHub repository.
+- [ ] T093 Commit the completed implementation using meaningful commit messages.
+- [ ] T094 Configure GitHub Pages deployment.
+- [ ] T095 Verify asset and navigation paths on the deployed website.
+- [ ] T096 Test direct access to project.html?id=... URLs on the deployed site.
+- [ ] T097 Verify the resume download on the deployed website.
+- [ ] T098 Perform a final review against the approved specification and constitution.
+- [ ] T099 Update `README.md` with project information and the deployed website URL.
+
+## Completion Criteria
+
+The feature is complete when:
+
+1. All required tasks have been completed or explicitly deferred with justification.
+2. All functional requirements are verified.
+3. All main website pages work correctly.
+4. The theme and navigation systems work across pages.
+5. Centralized content is successfully rendered.
+6. Project detail pages are accessible.
+7. The resume download works.
+8. The website is responsive and accessible.
+9. GitHub Pages deployment succeeds.
+10. The finished website satisfies the approved specification.
+
+**Next Stage:** Implementation
