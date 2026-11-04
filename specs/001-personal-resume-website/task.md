@@ -45,10 +45,10 @@ the original task text below, the amendment wins.
 - [x] T004 Create the `styles/` directory and its four CSS files.
 - [x] T005 Create the `scripts/` directory and its shared JavaScript files.
 - [x] T006 Create Create scripts/pages/ with home.js, about.js, projects.js, contact.js, and project.js.
-- [x] T007 Create the initial `.gitignore` file.
+- [x] T007 Create the initialx`.gitignore` file.
 - [x] T008 Create the initial `README.md`.
-- [ ] T009 Configure the HTML files to load the appropriate CSS and JavaScript modules.
-- [ ] T010 Run the website locally using VS Code Live Server and verify that the initial pages load.
+- [x] T009 Configure the HTML files to load the appropriate CSS and JavaScript modules.
+- [x] T010 Run the website locally using VS Code Live Server and verify that the initial pages load.
 
 ## Phase 2: Design System and Shared Components
 
