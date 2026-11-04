@@ -38,15 +38,15 @@ the original task text below, the amendment wins.
 
 ## Phase 1: Project Foundation
 
-- [ ] T000 Verify or initialize the Git repository (default branch main), save spec.md, plan.md, and tasks.md in specs/001-personal-resume-website/, make an initial commit of the constitution, specification, plan, and tasks, then create the 001-personal-resume-website branch for implementation.
-- [ ] T001 Create index.html, about.html, projects.html, contact.html, and project.html.
-- [ ] T002 Create the initial project asset directories for images, project screenshots, and documents.
-- [ ] T003 Create the `content/` directory for centralized JavaScript data.
-- [ ] T004 Create the `styles/` directory and its four CSS files.
-- [ ] T005 Create the `scripts/` directory and its shared JavaScript files.
-- [ ] T006 Create Create scripts/pages/ with home.js, about.js, projects.js, contact.js, and project.js.
-- [ ] T007 Create the initial `.gitignore` file.
-- [ ] T008 Create the initial `README.md`.
+- [x] T000 Verify or initialize the Git repository (default branch main), save spec.md, plan.md, and tasks.md in specs/001-personal-resume-website/, make an initial commit of the constitution, specification, plan, and tasks, then create the 001-personal-resume-website branch for implementation.
+- [x] T001 Create index.html, about.html, projects.html, contact.html, and project.html.
+- [x] T002 Create the initial project asset directories for images, project screenshots, and documents.
+- [x] T003 Create the `content/` directory for centralized JavaScript data.
+- [x] T004 Create the `styles/` directory and its four CSS files.
+- [x] T005 Create the `scripts/` directory and its shared JavaScript files.
+- [x] T006 Create Create scripts/pages/ with home.js, about.js, projects.js, contact.js, and project.js.
+- [x] T007 Create the initial `.gitignore` file.
+- [x] T008 Create the initial `README.md`.
 - [ ] T009 Configure the HTML files to load the appropriate CSS and JavaScript modules.
 - [ ] T010 Run the website locally using VS Code Live Server and verify that the initial pages load.
 
