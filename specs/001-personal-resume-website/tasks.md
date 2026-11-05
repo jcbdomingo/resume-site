@@ -59,12 +59,12 @@ the original task text below, the amendment wins.
 - [x] T015 Establish shared page layout and footer styling.
 - [x] T016 Create the shared navigation structure.
 - [x] T017 Verify that the design system is consistent across all initial pages.
-- [ ] T017A Add smooth scrolling (only when reduced motion is not requested) and gentle hover and focus transitions for links, buttons, and cards.
+- [x] T017A Add smooth scrolling (only when reduced motion is not requested) and gentle hover and focus transitions for links, buttons, and cards.
 
 ## Phase 3: Navigation and Theme Functionality
 
-- [ ] T018 Implement the shared navigation component in `navigation.js`.
-- [ ] T019 Implement desktop navigation behavior.
+- [x] T018 Implement the shared navigation component in `navigation.js`.
+- [x] T019 Implement desktop navigation behavior.
 - [ ] T020 Implement the collapsible mobile navigation menu.
 - [ ] T021 Add keyboard interaction and accessible navigation states.
 - [ ] T022 Implement system color preference detection in `theme.js`.
