@@ -1,4 +1,4 @@
-# Implementation Tasks: Personal Resume and Developer Portfolio Website
+x# Implementation Tasks: Personal Resume and Developer Portfolio Website
 
 **Feature:** `001-personal-resume-website`  
 **Specification:** `spec.md`  
@@ -56,9 +56,9 @@ the original task text below, the amendment wins.
 - [x] T012 Define typography, spacing, container widths, and base layout styles in `global.css`.
 - [x] T013 Implement reusable button styles in `components.css`.
 - [x] T014 Implement reusable card and technology-tag styles.
-- [ ] T015 Establish shared page layout and footer styling.
-- [ ] T016 Create the shared navigation structure.
-- [ ] T017 Verify that the design system is consistent across all initial pages.
+- [x] T015 Establish shared page layout and footer styling.
+- [x] T016 Create the shared navigation structure.
+- [x] T017 Verify that the design system is consistent across all initial pages.
 - [ ] T017A Add smooth scrolling (only when reduced motion is not requested) and gentle hover and focus transitions for links, buttons, and cards.
 
 ## Phase 3: Navigation and Theme Functionality
