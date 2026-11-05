@@ -1,4 +1,4 @@
-x# Implementation Tasks: Personal Resume and Developer Portfolio Website
+# Implementation Tasks: Personal Resume and Developer Portfolio Website
 
 **Feature:** `001-personal-resume-website`  
 **Specification:** `spec.md`  

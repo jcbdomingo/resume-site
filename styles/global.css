@@ -51,6 +51,10 @@
   --container-max-width: 70rem;
   --container-padding: var(--space-4);
   --radius: 0.5rem;
+
+  /* Motion (set to zero below for visitors who prefer reduced motion) */
+  --transition: 150ms ease-in-out;
+  --hover-lift: -2px;
 }
 
 
@@ -74,8 +78,34 @@
 
 
 /* --------------------------------------------------------------------------
-   3. Base styles
+   3. Reduced motion
+   Visitors who ask their device for less motion get no transitions
+   and no hover movement. Components only use the tokens above.
    -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: 0s;
+    --hover-lift: 0px;
+  }
+}
+
+/* Smooth scrolling for in-page links, only when motion is welcome. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   4. Base styles
+   -------------------------------------------------------------------------- */
+
+/* Leave room for the sticky header when jumping to a section, so the
+   target (and keyboard focus) is not hidden behind it. */
+html {
+  scroll-padding-top: 5rem;
+}
 
 /* Make width/height include padding and border: simpler to reason about. */
 *,
@@ -119,6 +149,7 @@ img {
 
 a {
   color: var(--color-accent);
+  transition: color var(--transition);
 }
 
 a:hover {
@@ -133,7 +164,7 @@ a:hover {
 
 
 /* --------------------------------------------------------------------------
-   4. Layout helper
+   5. Layout helper
    Centers content, limits its width, and keeps side padding on small screens.
    -------------------------------------------------------------------------- */
 .container {

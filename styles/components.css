@@ -89,6 +89,7 @@
   color: var(--color-text);
   text-decoration: none;
   border-bottom: 2px solid transparent;
+  transition: color var(--transition), border-color var(--transition);
 }
 
 .site-nav__link:hover {
@@ -152,6 +153,10 @@
   line-height: var(--line-height-tight);
   text-decoration: none;
   cursor: pointer;
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    color var(--transition);
 }
 
 /* Primary: filled. For the main action on a page. */
@@ -192,6 +197,16 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
+}
+
+/* Variant for cards that lead somewhere (for example, project cards). */
+.card--interactive {
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.card--interactive:hover {
+  transform: translateY(var(--hover-lift));
+  border-color: var(--color-accent);
 }
 
 .card__image {
