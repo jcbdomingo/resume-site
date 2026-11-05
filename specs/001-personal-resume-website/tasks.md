@@ -52,10 +52,10 @@ the original task text below, the amendment wins.
 
 ## Phase 2: Design System and Shared Components
 
-- [ ] T011 Define the initial color palette using CSS custom properties.
-- [ ] T012 Define typography, spacing, container widths, and base layout styles in `global.css`.
-- [ ] T013 Implement reusable button styles in `components.css`.
-- [ ] T014 Implement reusable card and technology-tag styles.
+- [x] T011 Define the initial color palette using CSS custom properties.
+- [x] T012 Define typography, spacing, container widths, and base layout styles in `global.css`.
+- [x] T013 Implement reusable button styles in `components.css`.
+- [x] T014 Implement reusable card and technology-tag styles.
 - [ ] T015 Establish shared page layout and footer styling.
 - [ ] T016 Create the shared navigation structure.
 - [ ] T017 Verify that the design system is consistent across all initial pages.
