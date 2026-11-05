@@ -2,6 +2,8 @@
    components.css
    Reusable interface pieces. Uses the tokens defined in global.css.
    Naming: .block, .block--variant, .block__part
+   Mobile-first: these styles describe the phone layout. Wider-screen
+   enhancements live in responsive.css.
    ========================================================================== */
 
 
@@ -48,6 +50,7 @@
 
 /* --------------------------------------------------------------------------
    Header and navigation
+   Phone layout: brand and Menu button on one row, links below when opened.
    -------------------------------------------------------------------------- */
 .site-header {
   position: sticky;
@@ -74,18 +77,59 @@
   text-decoration: none;
 }
 
+/* The Menu button (hamburger). Hidden on wider screens in responsive.css. */
+.site-nav__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;                 /* about 44px: comfortable touch target */
+  padding: var(--space-2) var(--space-3);
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+.site-nav__toggle:hover,
+.site-nav__toggle[aria-expanded="true"] {
+  background-color: var(--color-surface);
+  border-color: var(--color-accent);
+}
+
+/* Show the "hamburger" lines when closed, the "X" when open. */
+.site-nav__icon-close {
+  display: none;
+}
+
+.site-nav__toggle[aria-expanded="true"] .site-nav__icon-open {
+  display: none;
+}
+
+.site-nav__toggle[aria-expanded="true"] .site-nav__icon-close {
+  display: inline;
+}
+
+/* The links: hidden until the button is opened. display: none also removes
+   them from keyboard and screen-reader access while the menu is closed. */
 .site-nav__list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1) var(--space-4);
+  display: none;
+  flex-direction: column;
+  width: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+.site-nav__toggle[aria-expanded="true"] + .site-nav__list {
+  display: flex;
+}
+
 .site-nav__link {
   display: inline-block;
-  padding-block: var(--space-2);
+  padding-block: var(--space-3);       /* generous tap area on phones */
   color: var(--color-text);
   text-decoration: none;
   border-bottom: 2px solid transparent;

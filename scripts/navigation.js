@@ -32,6 +32,40 @@ function createNavItem(item, currentPage) {
   return `<li><a class="site-nav__link" href="${item.href}"${ariaCurrent}>${item.label}</a></li>`;
 }
 
+// --- Mobile menu: open/closed state -----------------------------------------
+// The state lives in the button's aria-expanded attribute. CSS reads that
+// same attribute to show or hide the links, so what users see and what
+// screen readers announce always agree.
+
+function isMenuOpen(toggle) {
+  return toggle.getAttribute("aria-expanded") === "true";
+}
+
+function setMenuOpen(toggle, shouldOpen) {
+  toggle.setAttribute("aria-expanded", String(shouldOpen));
+}
+
+function setupMenuToggle(nav) {
+  const toggle = nav.querySelector(".site-nav__toggle");
+  if (!toggle) {
+    return;
+  }
+
+  // Clicking the button (or pressing Enter / Space on it) opens or closes the menu.
+  toggle.addEventListener("click", () => {
+    setMenuOpen(toggle, !isMenuOpen(toggle));
+  });
+
+  // Pressing Escape anywhere inside the navigation closes the menu
+  // and returns focus to the button, so keyboard users do not get lost.
+  nav.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && isMenuOpen(toggle)) {
+      setMenuOpen(toggle, false);
+      toggle.focus();
+    }
+  });
+}
+
 // Builds the navigation and puts it into the page header.
 export function renderNavigation() {
   const header = document.getElementById("site-header");
@@ -45,7 +79,21 @@ export function renderNavigation() {
   header.innerHTML = `
     <nav class="site-nav container" aria-label="Main">
       <a class="site-nav__brand" href="index.html">${BRAND_NAME}</a>
-      <ul class="site-nav__list">${links}</ul>
+
+      <button class="site-nav__toggle" type="button"
+              aria-expanded="false" aria-controls="site-nav-list">
+        <svg class="site-nav__icon" width="20" height="20" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" aria-hidden="true" focusable="false">
+          <g class="site-nav__icon-open"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+          <g class="site-nav__icon-close"><path d="M6 6l12 12M18 6L6 18"/></g>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <ul class="site-nav__list" id="site-nav-list">${links}</ul>
     </nav>
   `;
+
+  setupMenuToggle(header.querySelector(".site-nav"));
 }
