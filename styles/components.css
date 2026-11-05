@@ -2,8 +2,138 @@
    components.css
    Reusable interface pieces. Uses the tokens defined in global.css.
    Naming: .block, .block--variant, .block__part
-   Navigation and footer will be added in later tasks.
    ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   Page layout shell
+   Body is a column: header, main (grows to fill the screen), footer.
+   This keeps the footer at the bottom even on short pages.
+   -------------------------------------------------------------------------- */
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;                  /* better on phones with moving browser bars */
+}
+
+.page__main {
+  flex: 1;
+  padding-block: var(--space-6);
+}
+
+
+/* --------------------------------------------------------------------------
+   Skip link (visible only when focused with the keyboard)
+   -------------------------------------------------------------------------- */
+.skip-link {
+  position: absolute;
+  top: -4rem;                          /* parked off-screen */
+  left: var(--space-4);
+  z-index: 200;
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  border-radius: var(--radius);
+}
+
+.skip-link:hover {
+  color: var(--color-on-accent);
+}
+
+.skip-link:focus {
+  top: var(--space-2);                 /* slides into view */
+}
+
+
+/* --------------------------------------------------------------------------
+   Header and navigation
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Used together with .container, so only vertical padding is set here. */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  padding-block: var(--space-3);
+}
+
+.site-nav__brand {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.site-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__link {
+  display: inline-block;
+  padding-block: var(--space-2);
+  color: var(--color-text);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav__link:hover {
+  color: var(--color-accent-hover);
+  border-bottom-color: var(--color-accent-hover);
+}
+
+/* The current page is marked in the HTML with aria-current="page". */
+.site-nav__link[aria-current="page"] {
+  font-weight: 600;
+  border-bottom-color: var(--color-accent);
+}
+
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  padding-block: var(--space-6);
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+}
+
+.site-footer__inner p {
+  margin: 0;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
 
 /* --------------------------------------------------------------------------
