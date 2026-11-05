@@ -1,0 +1,103 @@
+/* ==========================================================================
+   components.css
+   Reusable interface pieces. Uses the tokens defined in global.css.
+   Naming: .block, .block--variant, .block__part
+   Navigation and footer will be added in later tasks.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   Buttons (work on both <a> and <button> elements)
+   -------------------------------------------------------------------------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;                 /* about 44px: comfortable touch target */
+  padding: var(--space-2) var(--space-5);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  font: inherit;                       /* buttons ignore the page font otherwise */
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Primary: filled. For the main action on a page. */
+.button--primary {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.button--primary:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  color: var(--color-on-accent);       /* overrides the generic a:hover color */
+}
+
+/* Secondary: outlined. For supporting actions. */
+.button--secondary {
+  background-color: transparent;
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.button--secondary:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-accent-hover);
+  color: var(--color-accent-hover);
+}
+
+
+/* --------------------------------------------------------------------------
+   Cards
+   -------------------------------------------------------------------------- */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.card__image {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+.card__title {
+  margin: 0;
+  font-size: var(--font-size-xl);
+}
+
+.card__text {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+
+/* --------------------------------------------------------------------------
+   Technology tags (use a <ul class="tag-list"> with <li class="tag"> items)
+   -------------------------------------------------------------------------- */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag {
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;                /* fully rounded "pill" shape */
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
