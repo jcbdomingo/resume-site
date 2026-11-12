@@ -5,11 +5,14 @@
 **Implementation Plan:** `plan.md`  
 **Status:** Ready for Implementation
 
+- **A13 Project data fields:** `projects.js` entries also include `featured`,
+  a short `summary` for cards, and `lessonsLearned` (spec §4.4; T040, T049).
+
 - **A12 Theme switch:** The theme control (T023) is a sliding switch
   (`role="switch"`, `aria-checked`) instead of an icon button.
 
 - **A10 Theme init script:** `scripts/theme-init.js` is added. It is a small
-  non-module script loaded in the `<head>` of every page, above the stylesheets.
+  non-module script loaded in the `xhead>` of every page, above the stylesheets.
   It detects the system preference, restores a saved choice, and sets
   `data-theme` before the first paint (T022, T025, T026). `theme.js` (module)
   handles the toggle, saving, and system-change updates (T023, T024).
@@ -86,13 +89,13 @@ the original task text below, the amendment wins.
 
 ## Phase 4: Centralized Content Modules
 
-- [ ] T028 Create profile.js with structured profile information, including an interests list.
-- [ ] T029 Create `education.js` with educational background data.
-- [ ] T030 Create skills.js with categorized skills; each skill has a featured flag.
-- [ ] T031 Create projects.js; each project has a unique, URL-safe id. The detail URL is derived as project.html?id=<'id>.
-- [ ] T032 Create `experiences.js` with achievements and experience data.
-- [ ] T033 Verify that all content modules export valid JavaScript data.
-- [ ] T034 Verify that page scripts can successfully import centralized content.
+- [x] T028 Create profile.js with structured profile information, including an interests list.
+- [x] T029 Create `education.js` with educational background data.
+- [x] T030 Create skills.js with categorized skills; each skill has a featured flag.
+- [x] T031 Create projects.js; each project has a unique, URL-safe id. The detail URL is derived as project.html?id=<'id>.
+- [x] T032 Create `experiences.js` with achievements and experience data.
+- [x] T033 Verify that all content modules export valid JavaScript data.
+- [x] T034 Verify that page scripts can successfully import centralized content.
 - [ ] T034A Implement the shared footer component in components.js, rendering professional links from profile.js.
 
 ## Phase 5: Main Website Pages
