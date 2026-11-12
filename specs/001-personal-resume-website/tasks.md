@@ -73,12 +73,12 @@ the original task text below, the amendment wins.
 - [x] T019 Implement desktop navigation behavior.
 - [x] T020 Implement the collapsible mobile navigation menu.
 - [x] T021 Add keyboard interaction and accessible navigation states.
-- [ ] T022 Implement system color preference detection in `theme.js`.
-- [ ] T023 Implement manual light and dark theme switching.
-- [ ] T023A Add a subtle theme-change transition that respects reduced-motion preferences.
-- [ ] T024 Save manually selected theme preferences using `localStorage`.
-- [ ] T025 Restore saved theme preferences when the website is reopened.
-- [ ] T026 Prevent unnecessary theme flashing during initial page loading.
+- [x] T022 Implement system color preference detection in `theme.js`.
+- [x] T023 Implement manual light and dark theme switching.
+- [x] T023A Add a subtle theme-change transition that respects reduced-motion preferences.
+- [x] T024 Save manually selected theme preferences using `localStorage`.
+- [x] T025 Restore saved theme preferences when the website is reopened.
+- [x] T026 Prevent unnecessary theme flashing during initial page loading.
 - [ ] T027 Test navigation and theme functionality across all main pages.
 
 ## Phase 4: Centralized Content Modules

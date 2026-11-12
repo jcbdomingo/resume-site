@@ -6,7 +6,7 @@
 // ============================================================================
 
 // TEMPORARY: replace with the owner's name from content/profile.js (see T034A).
-const BRAND_NAME = "Carlo Domingo";
+const BRAND_NAME = "Your Name";
 
 // The site's pages. To add a page to the menu, add one line here.
 // "pages" lists the files that count as this menu item being the current page.
@@ -67,6 +67,7 @@ function setupMenuToggle(nav) {
 }
 
 // Builds the navigation and puts it into the page header.
+// Order inside the nav (also the Tab order): brand, theme button, menu button, links.
 export function renderNavigation() {
   const header = document.getElementById("site-header");
   if (!header) {
@@ -80,11 +81,26 @@ export function renderNavigation() {
     <nav class="site-nav container" aria-label="Main">
       <a class="site-nav__brand" href="index.html">${BRAND_NAME}</a>
 
-      <button class="site-nav__toggle" type="button"
+      <button class="nav-button theme-toggle" type="button"
+              aria-label="Dark mode" aria-pressed="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round"
+             stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <g class="theme-toggle__icon-moon">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </g>
+          <g class="theme-toggle__icon-sun">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </g>
+        </svg>
+      </button>
+
+      <button class="nav-button site-nav__toggle" type="button"
               aria-expanded="false" aria-controls="site-nav-list">
-        <svg class="site-nav__icon" width="20" height="20" viewBox="0 0 24 24"
-             fill="none" stroke="currentColor" stroke-width="2"
-             stroke-linecap="round" aria-hidden="true" focusable="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round"
+             aria-hidden="true" focusable="false">
           <g class="site-nav__icon-open"><path d="M4 6h16M4 12h16M4 18h16"/></g>
           <g class="site-nav__icon-close"><path d="M6 6l12 12M18 6L6 18"/></g>
         </svg>
