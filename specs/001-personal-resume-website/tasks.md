@@ -5,6 +5,9 @@
 **Implementation Plan:** `plan.md`  
 **Status:** Ready for Implementation
 
+- **A12 Theme switch:** The theme control (T023) is a sliding switch
+  (`role="switch"`, `aria-checked`) instead of an icon button.
+
 - **A10 Theme init script:** `scripts/theme-init.js` is added. It is a small
   non-module script loaded in the `<head>` of every page, above the stylesheets.
   It detects the system preference, restores a saved choice, and sets
@@ -79,7 +82,7 @@ the original task text below, the amendment wins.
 - [x] T024 Save manually selected theme preferences using `localStorage`.
 - [x] T025 Restore saved theme preferences when the website is reopened.
 - [x] T026 Prevent unnecessary theme flashing during initial page loading.
-- [ ] T027 Test navigation and theme functionality across all main pages.
+- [x] T027 Test navigation and theme functionality across all main pages.
 
 ## Phase 4: Centralized Content Modules
 

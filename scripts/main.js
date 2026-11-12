@@ -1,9 +1,12 @@
 // ============================================================================
 // main.js
 // Entry point for features shared by every page.
-// Theme switching (Phase 3) and the footer (Phase 4) will be added here.
+// The footer (Phase 4) will be added here.
 // ============================================================================
 
 import { renderNavigation } from "./navigation.js";
+import { initTheme } from "./theme.js";
 
+// Order matters: the navigation creates the theme switch, so build it first.
 renderNavigation();
+initTheme();

@@ -67,7 +67,7 @@ function setupMenuToggle(nav) {
 }
 
 // Builds the navigation and puts it into the page header.
-// Order inside the nav (also the Tab order): brand, theme button, menu button, links.
+// Order inside the nav (also the Tab order): brand, theme switch, menu button, links.
 export function renderNavigation() {
   const header = document.getElementById("site-header");
   if (!header) {
@@ -81,19 +81,23 @@ export function renderNavigation() {
     <nav class="site-nav container" aria-label="Main">
       <a class="site-nav__brand" href="index.html">${BRAND_NAME}</a>
 
-      <button class="nav-button theme-toggle" type="button"
-              aria-label="Dark mode" aria-pressed="false">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="2" stroke-linecap="round"
-             stroke-linejoin="round" aria-hidden="true" focusable="false">
-          <g class="theme-toggle__icon-moon">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </g>
-          <g class="theme-toggle__icon-sun">
+      <button class="theme-switch" type="button" role="switch"
+              aria-checked="false" aria-label="Dark mode">
+        <span class="theme-switch__thumb" aria-hidden="true">
+          <svg class="theme-switch__icon theme-switch__icon--sun"
+               width="12" height="12" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               focusable="false">
             <circle cx="12" cy="12" r="5"/>
             <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
-          </g>
-        </svg>
+          </svg>
+          <svg class="theme-switch__icon theme-switch__icon--moon"
+               width="12" height="12" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" focusable="false">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </span>
       </button>
 
       <button class="nav-button site-nav__toggle" type="button"

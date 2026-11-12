@@ -12,6 +12,10 @@
    This file loads after components.css, so these rules win when they apply.
    -------------------------------------------------------------------------- */
 @media (min-width: 48rem) {
+  .site-nav {
+    column-gap: var(--space-4);
+  }
+
   .site-nav__toggle {
     display: none;
   }

@@ -1,37 +1,76 @@
 // ============================================================================
-// theme-init.js
-// Chooses the color theme BEFORE the page is drawn, to avoid a flash of the
-// wrong colors. This is a regular (non-module) script, loaded at the top of
-// every page's <head>, above the stylesheets.
+// theme.js
+// Handles the theme switch, saving the visitor's choice, and following
+// system changes when the visitor has not made a choice.
 //
-// Priority:
-//   1. The visitor's saved choice (localStorage), if valid.
-//   2. Otherwise, the system color preference.
-//
-// The result is stored as data-theme="light" or "dark" on the <html> element,
-// which the CSS in global.css uses. The toggle button and saving a new choice
-// are handled later by theme.js. Keep STORAGE_KEY the same in both files.
+// The initial theme is chosen earlier by theme-init.js (before the page is
+// drawn). Keep STORAGE_KEY the same in both files.
 // ============================================================================
 
-(function () {
-  const STORAGE_KEY = "theme";
-  let theme = null;
+const STORAGE_KEY = "theme";
+const DARK_QUERY = "(prefers-color-scheme: dark)";
+const TRANSITION_CLASS = "theme-changing"; // styled in components.css
+const TRANSITION_MS = 300;
 
-  // 1. Use the saved choice, if there is one and it is valid.
+// Returns "light" or "dark" if the visitor has saved a choice, otherwise null.
+function getSavedTheme() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === "light" || saved === "dark") {
-      theme = saved;
-    }
+    return saved === "light" || saved === "dark" ? saved : null;
   } catch (error) {
-    // localStorage can be blocked by privacy settings. Ignore and continue.
+    return null; // localStorage can be blocked by privacy settings
+  }
+}
+
+function saveTheme(theme) {
+  try {
+    localStorage.setItem(STORAGE_KEY, theme);
+  } catch (error) {
+    // Ignore: the theme still changes, it just will not be remembered.
+  }
+}
+
+// The theme currently shown, read from the <html> element.
+function getCurrentTheme() {
+  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+}
+
+// Switches the theme. The temporary class lets the colors fade smoothly.
+function applyTheme(theme) {
+  const root = document.documentElement;
+  root.classList.add(TRANSITION_CLASS);
+  root.setAttribute("data-theme", theme);
+  window.setTimeout(() => root.classList.remove(TRANSITION_CLASS), TRANSITION_MS);
+}
+
+// Moves the switch to match the current theme (on = dark) and tells
+// screen readers its state through aria-checked.
+function updateSwitch(themeSwitch) {
+  if (!themeSwitch) {
+    return;
+  }
+  themeSwitch.setAttribute("aria-checked", String(getCurrentTheme() === "dark"));
+}
+
+export function initTheme() {
+  const themeSwitch = document.querySelector(".theme-switch");
+  updateSwitch(themeSwitch);
+
+  // A click is a deliberate choice, so it is saved.
+  if (themeSwitch) {
+    themeSwitch.addEventListener("click", () => {
+      const newTheme = getCurrentTheme() === "dark" ? "light" : "dark";
+      applyTheme(newTheme);
+      saveTheme(newTheme);
+      updateSwitch(themeSwitch);
+    });
   }
 
-  // 2. Otherwise follow the system preference.
-  if (theme === null) {
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    theme = prefersDark ? "dark" : "light";
-  }
-
-  document.documentElement.setAttribute("data-theme", theme);
-})();
+  // If the visitor has not chosen a theme, follow changes to the system setting.
+  window.matchMedia(DARK_QUERY).addEventListener("change", (event) => {
+    if (getSavedTheme() === null) {
+      applyTheme(event.matches ? "dark" : "light");
+      updateSwitch(themeSwitch);
+    }
+  });
+}
