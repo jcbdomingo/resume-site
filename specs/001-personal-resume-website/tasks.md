@@ -5,6 +5,12 @@
 **Implementation Plan:** `plan.md`  
 **Status:** Ready for Implementation
 
+- **A10 Theme init script:** `scripts/theme-init.js` is added. It is a small
+  non-module script loaded in the `<head>` of every page, above the stylesheets.
+  It detects the system preference, restores a saved choice, and sets
+  `data-theme` before the first paint (T022, T025, T026). `theme.js` (module)
+  handles the toggle, saving, and system-change updates (T023, T024).
+
 ## Amendments (2026-11-04)
 
 Approved after the pre-implementation review. Where an amendment conflicts with
@@ -65,8 +71,8 @@ the original task text below, the amendment wins.
 
 - [x] T018 Implement the shared navigation component in `navigation.js`.
 - [x] T019 Implement desktop navigation behavior.
-- [ ] T020 Implement the collapsible mobile navigation menu.
-- [ ] T021 Add keyboard interaction and accessible navigation states.
+- [x] T020 Implement the collapsible mobile navigation menu.
+- [x] T021 Add keyboard interaction and accessible navigation states.
 - [ ] T022 Implement system color preference detection in `theme.js`.
 - [ ] T023 Implement manual light and dark theme switching.
 - [ ] T023A Add a subtle theme-change transition that respects reduced-motion preferences.
