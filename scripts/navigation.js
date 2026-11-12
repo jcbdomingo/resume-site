@@ -5,8 +5,8 @@
 // exists in one place only.
 // ============================================================================
 
-// TEMPORARY: replace with the owner's name from content/profile.js (see T034A).
-const BRAND_NAME = "Your Name";
+import { profile } from "../content/profile.js";
+import { escapeHtml } from "./components.js";
 
 // The site's pages. To add a page to the menu, add one line here.
 // "pages" lists the files that count as this menu item being the current page.
@@ -79,7 +79,7 @@ export function renderNavigation() {
 
   header.innerHTML = `
     <nav class="site-nav container" aria-label="Main">
-      <a class="site-nav__brand" href="index.html">${BRAND_NAME}</a>
+      <a class="site-nav__brand" href="index.html">${escapeHtml(profile.name)}</a>
 
       <button class="theme-switch" type="button" role="switch"
               aria-checked="false" aria-label="Dark mode">
