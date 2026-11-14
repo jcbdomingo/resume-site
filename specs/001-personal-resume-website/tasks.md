@@ -96,16 +96,16 @@ the original task text below, the amendment wins.
 - [x] T032 Create `experiences.js` with achievements and experience data.
 - [x] T033 Verify that all content modules export valid JavaScript data.
 - [x] T034 Verify that page scripts can successfully import centralized content.
-- [ ] T034A Implement the shared footer component in components.js, rendering professional links from profile.js.
+- [x] T034A Implement the shared footer component in components.js, rendering professional links from profile.js.
 
 ## Phase 5: Main Website Pages
 
 ### Homepage
 
-- [ ] T035 Create the homepage semantic HTML structure.
-- [ ] T036 Implement the hero section with profile image, name, introduction, and CTA buttons.
-- [ ] T036A Add subtle developer-themed decorative elements to the hero (CSS or inline SVG), hidden from assistive technology, that do not overpower the introduction.
-- [ ] T037 Connect profile information from `profile.js` to the homepage.
+- [x] T035 Create the homepage semantic HTML structure.
+- [x] T036 Implement the hero section with profile image, name, introduction, and CTA buttons.
+- [x] T036A Add subtle developer-themed decorative elements to the hero (CSS or inline SVG), hidden from assistive technology, that do not overpower the introduction.
+- [x] T037 Connect profile information from `profile.js` to the homepage.
 - [ ] T038 Implement the short About Me section.
 - [ ] T039 Render the skills marked featured on the homepage.
 - [ ] T040 Render featured projects using centralized project data.
@@ -155,7 +155,7 @@ the original task text below, the amendment wins.
 
 ## Phase 7: Resume and Personal Assets
 
-- [ ] T068 Add a placeholder profile image.
+- [x] T068 Add a placeholder profile image.
 - [ ] T069 Add a placeholder PDF resume.
 - [ ] T070 Implement the Download Resume action.
 - [ ] T071 Verify that the PDF file downloads or opens correctly.
