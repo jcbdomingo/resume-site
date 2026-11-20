@@ -32,3 +32,17 @@
     padding-block: var(--space-2);
   }
 }
+
+  .hero__inner {
+    grid-template-columns: 1fr auto;
+    gap: var(--space-7);
+  }
+
+  .hero__image-wrap {
+    order: 0;
+  }
+
+  .hero__image {
+    width: 12rem;
+    height: 12rem;
+  }
