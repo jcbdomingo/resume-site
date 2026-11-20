@@ -45,6 +45,7 @@ function renderAbout() {
   link.href = "about.html";
   link.textContent = "Read more about me";
 
+  container.className = "about-preview";
   container.append(paragraph, link);
 } 
 
@@ -112,9 +113,29 @@ function renderFeaturedProjects() {
     });
 
   container.append(grid);
+} 
+
+function renderContactPreview() {
+  const container = document.getElementById("contact-preview");
+  if (!container) return;
+
+  const intro = document.createElement("p");
+  intro.textContent = "Want to work together or just say hello? Reach out.";
+
+  const email = document.createElement("a");
+  email.href = `mailto:${profile.email}`;
+  email.textContent = profile.email;
+
+  const more = document.createElement("a");
+  more.href = "contact.html";
+  more.textContent = "More ways to get in touch";
+
+  container.className = "contact-preview";
+  container.append(intro, email, more);
 }
 
 renderHero();
 renderAbout();
 renderFeaturedSkills();
 renderFeaturedProjects();
+renderContactPreview();

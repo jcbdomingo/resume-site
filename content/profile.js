@@ -8,7 +8,7 @@
 // ============================================================================
 
 export const profile = {
-  name: "Your Name",
+  name: "Carlo Domingo",
 
   // One or two sentences shown in the hero section on the home page.
   introduction:
@@ -16,8 +16,8 @@ export const profile = {
 
   // The longer biography on the About page. Each line becomes one paragraph.
   biography: [
-    "Replace this with a few sentences about who you are and what you study.",
-    "Replace this with a few sentences about what you enjoy building and where you want your career to go.",
+    "I'm currently a 2nd-year BSIT student at PUP Sta. Mesa looking to expand my technical knowledge and secure hands-on experience. ",
+    "I enjoy building web applications that are not only functional but also user-friendly and visually appealing. My goal is to become a full-stack developer and work on projects that make a positive impact.",
   ],
 
   // Personal and professional interests, shown on the About page.
@@ -28,9 +28,9 @@ export const profile = {
   profileImageAlt: "Portrait of Your Name",
 
   // Contact details and professional links.
-  email: "your.email@example.com",
-  github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-username",
+  email: "jcdomingo2024@gmail.com",
+  github: "https://github.com/jcbdomingo",
+  linkedin: "https://www.linkedin.com/in/john-carlo-domingo-2867913b8/",
 
   // Other professional links for the Contact page. Add entries like:
   //   { label: "Portfolio", url: "https://example.com" },

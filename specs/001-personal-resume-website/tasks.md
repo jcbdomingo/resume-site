@@ -109,7 +109,7 @@ the original task text below, the amendment wins.
 - [x] T038 Implement the short About Me section.
 - [x] T039 Render the skills marked featured on the homepage.
 - [x] T040 Render featured projects using centralized project data.
-- [ ] T041 Implement the contact preview section.
+- [x] T041 Implement the contact preview section.
 - [ ] T042 Implement homepage-specific interactions and styling.
 - [ ] T042A Add minimal CSS-based entrance animations to the homepage that respect reduced-motion preferences.
 
