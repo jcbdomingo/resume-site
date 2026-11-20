@@ -6,6 +6,7 @@
 // ============================================================================
 
 import { profile } from "../../content/profile.js";
+import { skillCategories } from "../../content/skills.js";
 
 // Puts plain text into the element with the given id.
 // textContent treats the value as text, never as HTML, so it is always safe.
@@ -44,7 +45,29 @@ function renderAbout() {
   link.textContent = "Read more about me";
 
   container.append(paragraph, link);
+} 
+
+function renderFeaturedSkills() {
+  const container = document.getElementById("featured-skills");
+  if (!container) return;
+
+  const featured = skillCategories.flatMap((group) =>
+    group.skills.filter((skill) => skill.featured)
+  );
+
+  const list = document.createElement("ul");
+  list.className = "skill-list";
+
+  featured.forEach((skill) => {
+    const item = document.createElement("li");
+    item.className = "skill-list__item";
+    item.textContent = skill.level ? `${skill.name} (${skill.level})` : skill.name;
+    list.append(item);
+  });
+
+  container.append(list);
 }
 
 renderHero();
 renderAbout();
+renderFeaturedSkills();
