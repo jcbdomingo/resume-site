@@ -43,6 +43,9 @@
   .hero__image {
     width: 12rem;
     height: 12rem;
+  } 
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
