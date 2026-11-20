@@ -111,7 +111,7 @@ the original task text below, the amendment wins.
 - [x] T040 Render featured projects using centralized project data.
 - [x] T041 Implement the contact preview section.
 - [x] T042 Implement homepage-specific interactions and styling.
-- [ ] T042A Add minimal CSS-based entrance animations to the homepage that respect reduced-motion preferences.
+- [x] T042A Add minimal CSS-based entrance animations to the homepage that respect reduced-motion preferences.
 
 ### About Page
 
