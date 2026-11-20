@@ -6,7 +6,8 @@
 // ============================================================================
 
 import { profile } from "../../content/profile.js";
-import { skillCategories } from "../../content/skills.js";
+import { skillCategories } from "../../content/skills.js"; 
+import { projects } from "../../content/projects.js";
 
 // Puts plain text into the element with the given id.
 // textContent treats the value as text, never as HTML, so it is always safe.
@@ -66,8 +67,54 @@ function renderFeaturedSkills() {
   });
 
   container.append(list);
+} 
+
+function renderFeaturedProjects() {
+  const container = document.getElementById("featured-projects");
+  if (!container) return;
+
+  const grid = document.createElement("div");
+  grid.className = "project-grid";
+
+  projects
+    .filter((project) => project.featured)
+    .forEach((project) => {
+      const card = document.createElement("article");
+      card.className = "project-card";
+
+      const image = document.createElement("img");
+      image.className = "project-card__image";
+      image.src = project.thumbnail.src;
+      image.alt = project.thumbnail.alt;
+      image.loading = "lazy";
+
+      const title = document.createElement("h3");
+      title.className = "project-card__title";
+      const link = document.createElement("a");
+      link.href = `project.html?id=${encodeURIComponent(project.id)}`;
+      link.textContent = project.title;
+      title.append(link);
+
+      const summary = document.createElement("p");
+      summary.className = "project-card__summary";
+      summary.textContent = project.summary;
+
+      const tags = document.createElement("ul");
+      tags.className = "project-card__tags";
+      project.technologies.forEach((tech) => {
+        const tag = document.createElement("li");
+        tag.textContent = tech;
+        tags.append(tag);
+      });
+
+      card.append(image, title, summary, tags);
+      grid.append(card);
+    });
+
+  container.append(grid);
 }
 
 renderHero();
 renderAbout();
 renderFeaturedSkills();
+renderFeaturedProjects();
