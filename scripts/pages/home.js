@@ -30,6 +30,21 @@ function renderHero() {
   if (resumeLink) {
     resumeLink.href = profile.resumePath;
   }
+} 
+
+function renderAbout() {
+  const container = document.getElementById("about-preview");
+  if (!container) return;
+
+  const paragraph = document.createElement("p");
+  paragraph.textContent = profile.biography[0];
+
+  const link = document.createElement("a");
+  link.href = "about.html";
+  link.textContent = "Read more about me";
+
+  container.append(paragraph, link);
 }
 
 renderHero();
+renderAbout();

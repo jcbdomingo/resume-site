@@ -106,7 +106,7 @@ the original task text below, the amendment wins.
 - [x] T036 Implement the hero section with profile image, name, introduction, and CTA buttons.
 - [x] T036A Add subtle developer-themed decorative elements to the hero (CSS or inline SVG), hidden from assistive technology, that do not overpower the introduction.
 - [x] T037 Connect profile information from `profile.js` to the homepage.
-- [ ] T038 Implement the short About Me section.
+- [x] T038 Implement the short About Me section.
 - [ ] T039 Render the skills marked featured on the homepage.
 - [ ] T040 Render featured projects using centralized project data.
 - [ ] T041 Implement the contact preview section.
