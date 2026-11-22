@@ -115,7 +115,7 @@ the original task text below, the amendment wins.
 
 ### About Page
 
-- [ ] T043 Create the About page semantic HTML structure.
+- [x] T043 Create the About page semantic HTML structure.
 - [ ] T044 Render the detailed biography from centralized profile data.
 - [ ] T044A Render personal and professional interests from profile.js on the About page.
 - [ ] T045 Render educational background from `education.js`.
