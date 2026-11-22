@@ -134,7 +134,7 @@ the original task text below, the amendment wins.
 
 ### Contact Page
 
-- [ ] T054 Create the Contact page semantic HTML structure.
+- [x] T054 Create the Contact page semantic HTML structure.
 - [ ] T055 Display the professional email address.
 - [ ] T056 Implement the clickable `mailto:` link.
 - [ ] T057 Display GitHub, LinkedIn, and other professional links.
