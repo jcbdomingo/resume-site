@@ -7,7 +7,8 @@
 
 import { profile } from "../../content/profile.js";
 import { skillCategories } from "../../content/skills.js"; 
-import { projects } from "../../content/projects.js";
+import { projects } from "../../content/projects.js"; 
+import { certificates } from "../../content/certificates.js";
 
 // Puts plain text into the element with the given id.
 // textContent treats the value as text, never as HTML, so it is always safe.
@@ -132,6 +133,52 @@ function renderContactPreview() {
 
   container.className = "contact-preview";
   container.append(intro, email, more);
+} 
+
+function renderCertificates() {
+  const section = document.getElementById("certificates");
+  const container = document.getElementById("certificate-list");
+  if (!section || !container) return;
+
+  if (certificates.length === 0) {
+    section.hidden = true;
+    return;
+  }
+
+  const grid = document.createElement("div");
+  grid.className = "certificate-grid";
+
+  certificates.forEach((certificate) => {
+    const card = document.createElement("article");
+    card.className = "certificate-card";
+
+    const title = document.createElement("h3");
+    title.className = "certificate-card__title";
+    const link = document.createElement("a");
+    link.href = certificate.file;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = certificate.title;
+    link.setAttribute("aria-label", `${certificate.title} (opens in a new tab)`);
+    title.append(link);
+
+    const issuer = document.createElement("p");
+    issuer.className = "certificate-card__issuer";
+    issuer.textContent = certificate.issuer;
+
+    const date = document.createElement("p");
+    date.className = "certificate-card__date";
+    date.textContent = certificate.date;
+
+    const description = document.createElement("p");
+    description.className = "certificate-card__description";
+    description.textContent = certificate.description;
+
+    card.append(title, issuer, date, description);
+    grid.append(card);
+  });
+
+  container.append(grid);
 }
 
 renderHero();
@@ -139,3 +186,5 @@ renderAbout();
 renderFeaturedSkills();
 renderFeaturedProjects();
 renderContactPreview();
+renderCertificates(); 
+

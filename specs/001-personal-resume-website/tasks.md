@@ -112,6 +112,7 @@ the original task text below, the amendment wins.
 - [x] T041 Implement the contact preview section.
 - [x] T042 Implement homepage-specific interactions and styling.
 - [x] T042A Add minimal CSS-based entrance animations to the homepage that respect reduced-motion preferences.
+- [x] T042B Add a Certificates section to the homepage, rendered from `content/certificates.js`; each certificate opens its e-certificate file in a new tab.
 
 ### About Page
 

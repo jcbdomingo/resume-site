@@ -15,7 +15,7 @@ export const education = [
     // Optional notes: coursework, honors, activities. Use [] if you have none.
     details: [
       "Relevant coursework: Data Structures, Web Development, Database Management",
-      "Honors: President's List (2025-2026) 1st",
+      "Honors: President's List (2025-2026) 1st year",
       "Activities: Member of the Google Development Group(GDG)",
     ],
   },

@@ -21,7 +21,7 @@ export const profile = {
   ],
 
   // Personal and professional interests, shown on the About page.
-  interests: ["Web development", "Problem solving", "Learning new technologies"],
+  interests: ["Web development", "Software development", "Learning new technologies", "AI guided development", "SDD"],
 
   // Profile photo. The alt text describes the image for screen readers.
   profileImage: "assets/images/profile-placeholder.svg",
