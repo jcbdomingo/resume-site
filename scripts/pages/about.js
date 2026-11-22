@@ -1,4 +1,5 @@
 import { profile } from "../../content/profile.js";
+import { skillCategories } from "../../content/skills.js";
 import { education } from "../../content/education.js";
 import { achievements, experiences } from "../../content/experiences.js";
 
@@ -114,9 +115,33 @@ function renderExperiences() {
     article.append(heading, issuer, date, description);
     container.append(article);
   });
+} 
+
+function renderSkills() {
+  const container = document.getElementById("about-skills");
+  if (!container) return;
+
+  skillCategories.forEach((group) => {
+    const heading = document.createElement("h3");
+    heading.className = "entry__title";
+    heading.textContent = group.category;
+
+    const list = document.createElement("ul");
+    list.className = "skill-list";
+
+    group.skills.forEach((skill) => {
+      const item = document.createElement("li");
+      item.className = "skill-list__item";
+      item.textContent = skill.level ? `${skill.name} (${skill.level})` : skill.name;
+      list.append(item);
+    });
+
+    container.append(heading, list);
+  });
 }
 
 renderBiography();
 renderInterests();
 renderEducation();
 renderExperiences();
+renderSkills(); 

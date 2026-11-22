@@ -119,8 +119,8 @@ the original task text below, the amendment wins.
 - [x] T044 Render the detailed biography from centralized profile data.
 - [x] T044A Render personal and professional interests from profile.js on the About page.
 - [x] T045 Render educational background from `education.js`.
-- [ ] T046 Render achievements and experiences from `experiences.js`.
-- [ ] T046A Render the complete categorized skills list from skills.js on the About page.
+- [x] T046 Render achievements and experiences from `experiences.js`.
+- [x] T046A Render the complete categorized skills list from skills.js on the About page.
 - [ ] T047 Implement About page-specific styling.
 
 ### Projects Page

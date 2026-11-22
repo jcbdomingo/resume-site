@@ -159,4 +159,39 @@
   font-family: var(--font-mono);
   font-size: var(--font-size-sm);
   color: var(--color-accent);
+} 
+
+
+.entry {
+  margin-bottom: var(--space-5);
+}
+
+.entry__title {
+  margin: 0 0 var(--space-1);
+}
+
+.entry__subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.entry__period {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  color: var(--color-accent);
+}
+
+.entry ul {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+#about-skills .entry__title {
+  margin-top: var(--space-5);
+  margin-bottom: var(--space-3);
+}
+
+#about-skills .entry__title:first-child {
+  margin-top: 0;
 }
