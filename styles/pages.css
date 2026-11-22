@@ -194,4 +194,15 @@
 
 #about-skills .entry__title:first-child {
   margin-top: 0;
+} 
+
+
+.section__subtitle {
+  margin: 0 0 var(--space-4);
+  color: var(--color-text-muted);
 }
+
+#project-gallery {
+  margin-top: var(--space-4);
+}
+

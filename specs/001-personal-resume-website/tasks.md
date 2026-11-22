@@ -130,7 +130,7 @@ the original task text below, the amendment wins.
 - [x] T050 Implement the additional project gallery.
 - [x] T051 Render project cards from centralized project data.
 - [x] T052 Link each project card to project.html?id=<'id>.
-- [ ] T053 Implement Projects page-specific styling.
+- [x] T053 Implement Projects page-specific styling.
 
 ### Contact Page
 
