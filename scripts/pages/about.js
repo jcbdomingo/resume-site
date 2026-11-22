@@ -1,5 +1,6 @@
 import { profile } from "../../content/profile.js";
 import { education } from "../../content/education.js";
+import { achievements, experiences } from "../../content/experiences.js";
 
 function renderBiography() {
   const container = document.getElementById("about-biography");
@@ -58,8 +59,64 @@ function renderEducation() {
     article.append(heading, program, period, list);
     container.append(article);
   });
+} 
+
+function renderExperiences() {
+  const container = document.getElementById("about-experiences");
+  if (!container) return;
+
+  experiences.forEach((entry) => {
+    const article = document.createElement("article");
+    article.className = "entry";
+
+    const heading = document.createElement("h3");
+    heading.className = "entry__title";
+    heading.textContent = entry.role;
+
+    const organization = document.createElement("p");
+    organization.className = "entry__subtitle";
+    organization.textContent = entry.organization;
+
+    const period = document.createElement("p");
+    period.className = "entry__period";
+    period.textContent = entry.period;
+
+    const list = document.createElement("ul");
+    entry.description.forEach((text) => {
+      const item = document.createElement("li");
+      item.textContent = text;
+      list.append(item);
+    });
+
+    article.append(heading, organization, period, list);
+    container.append(article);
+  });
+
+  achievements.forEach((entry) => {
+    const article = document.createElement("article");
+    article.className = "entry";
+
+    const heading = document.createElement("h3");
+    heading.className = "entry__title";
+    heading.textContent = entry.title;
+
+    const issuer = document.createElement("p");
+    issuer.className = "entry__subtitle";
+    issuer.textContent = entry.issuer;
+
+    const date = document.createElement("p");
+    date.className = "entry__period";
+    date.textContent = entry.date;
+
+    const description = document.createElement("p");
+    description.textContent = entry.description;
+
+    article.append(heading, issuer, date, description);
+    container.append(article);
+  });
 }
 
 renderBiography();
 renderInterests();
 renderEducation();
+renderExperiences();
