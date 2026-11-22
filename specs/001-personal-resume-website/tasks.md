@@ -164,13 +164,13 @@ the original task text below, the amendment wins.
 
 ## Phase 8: Responsive Design and Accessibility
 
-- [ ] T073 Review the mobile-first base styles and consolidate tablet/desktop enhancements in responsive.css using min-width queries.
-- [ ] T074 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
-- [ ] T075 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
-- [ ] T076 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
-- [ ] T077 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
-- [ ] T078 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
-- [ ] T079 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
+- [x] T073 Review the mobile-first base styles and consolidate tablet/desktop enhancements in responsive.css using min-width queries.
+- [x] T074 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [x] T075 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [x] T076 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [x] T077 Verify and refine the desktop, laptop, tablet, and mobile layouts, plus navigation and touch behavior.
+- [x] T078 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
+- [x] T079 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
 - [ ] T080 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
 - [ ] T081 Final verification of alt text, keyboard access and focus, contrast, and reduced motion. Fix anything missed earlier.
 
