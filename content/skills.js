@@ -35,4 +35,19 @@ export const skillCategories = [
       { name: "Problem solving", featured: false },
     ],
   },
+    {
+    category: "Development Practices",
+    skills: [
+      { name: "GitHub Spec Kit (Spec-Driven Development)", featured: true, level: "Learning" },
+    ],
+  },
+  {
+    category: "AI Tools",
+    skills: [
+      { name: "Claude (code writing)", featured: true },
+      { name: "ChatGPT (idea development)", featured: false },
+      { name: "GitHub Copilot (GitHub and VS Code issues)", featured: false },
+      { name: "Gemini (general tasks)", featured: false },
+    ],
+  },
 ];
