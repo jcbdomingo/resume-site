@@ -138,7 +138,7 @@ the original task text below, the amendment wins.
 - [x] T055 Display the professional email address.
 - [x] T056 Implement the clickable `mailto:` link.
 - [x] T057 Display GitHub, LinkedIn, and other professional links.
-- [ ] T058 Implement Contact page-specific styling.
+- [x] T058 Implement Contact page-specific styling.
 
 ## Phase 6: Individual Project Detail Pages
 
