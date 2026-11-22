@@ -1,4 +1,5 @@
 import { profile } from "../../content/profile.js";
+import { education } from "../../content/education.js";
 
 function renderBiography() {
   const container = document.getElementById("about-biography");
@@ -26,7 +27,39 @@ function renderInterests() {
   });
 
   container.append(list);
+} 
+function renderEducation() {
+  const container = document.getElementById("about-education");
+  if (!container) return;
+
+  education.forEach((entry) => {
+    const article = document.createElement("article");
+    article.className = "entry";
+
+    const heading = document.createElement("h3");
+    heading.className = "entry__title";
+    heading.textContent = entry.institution;
+
+    const program = document.createElement("p");
+    program.className = "entry__subtitle";
+    program.textContent = entry.program;
+
+    const period = document.createElement("p");
+    period.className = "entry__period";
+    period.textContent = entry.period;
+
+    const list = document.createElement("ul");
+    entry.details.forEach((detail) => {
+      const item = document.createElement("li");
+      item.textContent = detail;
+      list.append(item);
+    });
+
+    article.append(heading, program, period, list);
+    container.append(article);
+  });
 }
 
 renderBiography();
 renderInterests();
+renderEducation();

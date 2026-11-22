@@ -9,13 +9,14 @@
 
 export const education = [
   {
-    institution: "Your University",
+    institution: "Polytechnic University of the Philippines",
     program: "Bachelor of Science in Information Technology",
-    period: "20XX – Present",
+    period: "2025 – 2029",
     // Optional notes: coursework, honors, activities. Use [] if you have none.
     details: [
-      "Replace this with relevant coursework or activities.",
-      "Replace this with an honor, award, or organization.",
+      "Relevant coursework: Data Structures, Web Development, Database Management",
+      "Honors: President's List (2025-2026) 1st",
+      "Activities: Member of the Google Development Group(GDG)",
     ],
   },
 ];
