@@ -157,10 +157,10 @@ the original task text below, the amendment wins.
 ## Phase 7: Resume and Personal Assets
 
 - [x] T068 Add a placeholder profile image.
-- [ ] T069 Add a placeholder PDF resume.
-- [ ] T070 Implement the Download Resume action.
-- [ ] T071 Verify that the PDF file downloads or opens correctly.
-- [ ] T072 Verify that profile images and document paths work locally.
+- [x] T069 Add a placeholder PDF resume.
+- [x] T070 Implement the Download Resume action.
+- [x] T071 Verify that the PDF file downloads or opens correctly.
+- [x] T072 Verify that profile images and document paths work locally.
 
 ## Phase 8: Responsive Design and Accessibility
 
