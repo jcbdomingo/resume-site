@@ -121,15 +121,15 @@ the original task text below, the amendment wins.
 - [x] T045 Render educational background from `education.js`.
 - [x] T046 Render achievements and experiences from `experiences.js`.
 - [x] T046A Render the complete categorized skills list from skills.js on the About page.
-- [ ] T047 Implement About page-specific styling.
+- [x] T047 Implement About page-specific styling.
 
 ### Projects Page
 
-- [ ] T048 Create the Projects page semantic HTML structure.
-- [ ] T049 Implement the featured projects presentation.
-- [ ] T050 Implement the additional project gallery.
-- [ ] T051 Render project cards from centralized project data.
-- [ ] T052 Link each project card to project.html?id=<'id>.
+- [x] T048 Create the Projects page semantic HTML structure.
+- [x] T049 Implement the featured projects presentation.
+- [x] T050 Implement the additional project gallery.
+- [x] T051 Render project cards from centralized project data.
+- [x] T052 Link each project card to project.html?id=<'id>.
 - [ ] T053 Implement Projects page-specific styling.
 
 ### Contact Page
