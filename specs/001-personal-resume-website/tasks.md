@@ -181,8 +181,8 @@ the original task text below, the amendment wins.
 - [ ] T084 Add actual project descriptions and screenshots.
 - [x] T085 Add the actual profile photo.
 - [x] T086 Replace the placeholder resume with the final PDF.
-- [ ] T087 Verify all professional links and contact information.
-- [ ] T088 Check all pages for broken links and missing assets.
+- [x] T087 Verify all professional links and contact information.
+- [x] T088 Check all pages for broken links and missing assets.
 - [ ] T089 Check browser console for JavaScript errors.
 - [ ] T090 Verify all functional requirements against `spec.md`.
 
