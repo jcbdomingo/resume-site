@@ -183,7 +183,7 @@ the original task text below, the amendment wins.
 - [x] T086 Replace the placeholder resume with the final PDF.
 - [x] T087 Verify all professional links and contact information.
 - [x] T088 Check all pages for broken links and missing assets.
-- [ ] T089 Check browser console for JavaScript errors.
+- [x] T089 Check browser console for JavaScript errors.
 - [ ] T090 Verify all functional requirements against `spec.md`.
 
 ## Phase 10: GitHub and Deployment
