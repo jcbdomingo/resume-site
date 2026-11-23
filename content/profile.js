@@ -24,8 +24,8 @@ export const profile = {
   interests: ["Web development", "Software development", "Learning new technologies", "AI guided development", "SDD"],
 
   // Profile photo. The alt text describes the image for screen readers.
-  profileImage: "assets/images/profile-placeholder.svg",
-  profileImageAlt: "Portrait of Your Name",
+  profileImage: "assets/images/profile.jpeg",
+    profileImageAlt: "Portrait of Carlo Domingo",
 
   // Contact details and professional links.
   email: "jcdomingo2024@gmail.com",
@@ -37,5 +37,6 @@ export const profile = {
   otherLinks: [],
 
   // The PDF resume that visitors can download.
-  resumePath: "assets/documents/resume-placeholder.pdf",
+  resumePath: "assets/documents/resume-carlo-domingo.pdf",
+  
 };

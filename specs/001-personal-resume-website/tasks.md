@@ -179,8 +179,8 @@ the original task text below, the amendment wins.
 - [x] T082 Replace placeholder profile information with approved personal content.
 - [x] T083 Replace placeholder education, skills, and experience information.
 - [ ] T084 Add actual project descriptions and screenshots.
-- [ ] T085 Add the actual profile photo.
-- [ ] T086 Replace the placeholder resume with the final PDF.
+- [x] T085 Add the actual profile photo.
+- [x] T086 Replace the placeholder resume with the final PDF.
 - [ ] T087 Verify all professional links and contact information.
 - [ ] T088 Check all pages for broken links and missing assets.
 - [ ] T089 Check browser console for JavaScript errors.
