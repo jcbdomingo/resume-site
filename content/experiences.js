@@ -10,22 +10,21 @@
 // Awards, certifications, honors, competitions.
 export const achievements = [
   {
-    title: "Sample Achievement",
-    issuer: "Organization or Institution",
-    date: "20XX",
-    description: "Replace this with a sentence about what you achieved.",
+    title: "Consistent President's List Awardee",
+    issuer: "Polytechnic University of the Philippines",
+    date: "2025 - 2026",
+    description: "Recognized for outstanding academic performance and maintaining a high GPA.",
   },
 ];
 
 // Internships, jobs, volunteering, student organizations.
 export const experiences = [
   {
-    role: "Sample Role",
-    organization: "Organization Name",
-    period: "20XX – 20XX",
+    role: "Member",
+    organization: "Google Developer Groups on Campus PUP (GDG)",    
+    date: "2025 – 2026",
     description: [
-      "Replace this with something you did or contributed.",
-      "Replace this with another responsibility or result.",
+      "Contributed to various projects and initiatives aimed at promoting web development skills among students.",
     ],
   },
 ];
