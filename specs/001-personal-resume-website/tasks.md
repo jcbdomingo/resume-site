@@ -196,7 +196,7 @@ the original task text below, the amendment wins.
 - [ ] T096 Test direct access to project.html?id=... URLs on the deployed site.
 - [x] T097 Verify the resume download on the deployed website.
 - [ ] T098 Perform a final review against the approved specification and constitution.
-- [ ] T099 Update `README.md` with project information and the deployed website URL.
+- [x] T099 Update `README.md` with project information and the deployed website URL.
 
 ## Completion Criteria
 
