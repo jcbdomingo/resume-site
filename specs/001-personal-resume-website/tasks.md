@@ -184,14 +184,14 @@ the original task text below, the amendment wins.
 - [x] T087 Verify all professional links and contact information.
 - [x] T088 Check all pages for broken links and missing assets.
 - [x] T089 Check browser console for JavaScript errors.
-- [ ] T090 Verify all functional requirements against `spec.md`.
+- [x] T090 Verify all functional requirements against `spec.md`.
 
 ## Phase 10: GitHub and Deployment
 
-- [ ] T091 Verify the repository is clean, the history is meaningful, and the feature branch is merged to main before deployment.
-- [ ] T092 Create and configure the GitHub repository.
-- [ ] T093 Commit the completed implementation using meaningful commit messages.
-- [ ] T094 Configure GitHub Pages deployment.
+- [x] T091 Verify the repository is clean, the history is meaningful, and the feature branch is merged to main before deployment.
+- [x] T092 Create and configure the GitHub repository.
+- [x] T093 Commit the completed implementation using meaningful commit messages.
+- [x] T094 Configure GitHub Pages deployment.
 - [ ] T095 Verify asset and navigation paths on the deployed website.
 - [ ] T096 Test direct access to project.html?id=... URLs on the deployed site.
 - [ ] T097 Verify the resume download on the deployed website.
