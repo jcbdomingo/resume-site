@@ -192,9 +192,9 @@ the original task text below, the amendment wins.
 - [x] T092 Create and configure the GitHub repository.
 - [x] T093 Commit the completed implementation using meaningful commit messages.
 - [x] T094 Configure GitHub Pages deployment.
-- [ ] T095 Verify asset and navigation paths on the deployed website.
+- [x] T095 Verify asset and navigation paths on the deployed website.
 - [ ] T096 Test direct access to project.html?id=... URLs on the deployed site.
-- [ ] T097 Verify the resume download on the deployed website.
+- [x] T097 Verify the resume download on the deployed website.
 - [ ] T098 Perform a final review against the approved specification and constitution.
 - [ ] T099 Update `README.md` with project information and the deployed website URL.
 
