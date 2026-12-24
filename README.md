@@ -48,3 +48,5 @@ Edit a file, commit, and push to `main`. GitHub Pages republishes in about a min
 ## Built with
 
 Planned and tracked with [GitHub Spec Kit](https://github.com/github/spec-kit) (spec-driven development). AI tools were used for coding help, ideation and troubleshooting.
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/jcbdomingo/resume-site?utm_source=readme&utm_medium=badge)
