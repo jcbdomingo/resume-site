@@ -1,0 +1,52 @@
+/* ==========================================================================
+   responsive.css
+   Mobile-first enhancements. The base styles (global, components, pages)
+   describe the phone layout. The rules here only ADD to them for wider
+   screens, using min-width media queries.
+   Breakpoint used so far: 48rem (about 768px, tablets and up).
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   Tablet and up: show the full navigation in a row, hide the Menu button.
+   This file loads after components.css, so these rules win when they apply.
+   -------------------------------------------------------------------------- */
+@media (min-width: 48rem) {
+  .site-nav {
+    column-gap: var(--space-4);
+  }
+
+  .site-nav__toggle {
+    display: none;
+  }
+
+  .site-nav__list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: auto;
+    gap: var(--space-1) var(--space-4);
+  }
+
+  .site-nav__link {
+    padding-block: var(--space-2);
+  }
+  .hero__inner {
+    grid-template-columns: 1fr auto;
+    gap: var(--space-7);
+  }
+
+  .hero__image-wrap {
+    order: 0;
+  }
+
+  .hero__image {
+    width: 12rem;
+    height: 12rem;
+  } 
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+  

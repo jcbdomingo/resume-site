@@ -73,6 +73,15 @@ Each major website section will have its own HTML page. Shared styling, JavaScri
 - Separate content from page presentation.
 - Provide reusable data for different pages.
 
+### Decision: Project detail pages
+
+**Chosen:** One reusable `project.html` that renders a project selected by `?id=`.
+**Alternatives considered:** (1) One HTML file per project: simple URLs, but
+duplicated structure that drifts apart. (2) Hash-based routing or a framework:
+more powerful, but unnecessary complexity for this project.
+**Why:** It keeps content in `projects.js` (Constitution III), avoids
+duplication (Constitution I), and works on GitHub Pages as a static site.
+
 ## 3. Project Folder Structure
 
 ```text

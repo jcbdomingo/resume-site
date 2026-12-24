@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Personal Resume Website</title>
+
+  <!-- Theme: runs first so the right colors show from the start (no flash). -->
+  <script src="scripts/theme-init.js"></script>
+
+  <!-- Styles: order matters. Later files can override earlier ones. -->
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/pages.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+
+  <!-- Scripts: ES modules, deferred automatically -->
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/pages/projects.js"></script>
+</head>
+<body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Filled in by JavaScript (navigation: T018) -->
+  <header class="site-header" id="site-header"></header>
+
+  <main class="page__main" id="main-content">
+        <section class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h1 class="section__title" id="projects-title">Projects</h1>
+        <h2 class="section__subtitle" id="featured-title">Featured Projects</h2>
+        <div id="featured-projects"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 class="section__title" id="gallery-title">More Projects</h2>
+        <div id="project-gallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Filled in by JavaScript (footer: T034A) -->
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>
